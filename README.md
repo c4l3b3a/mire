@@ -1,1 +1,1 @@
-# mire
+# Make It Rain Engine (MIRE)
